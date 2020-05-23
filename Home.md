@@ -15,7 +15,9 @@ Naredni ciljevi
 * Promenjena struktura projekta
 * Dodata delimicna provera(samo za jedan oblik) poklapanja figura sa centralnom kockom
 
-Dodato je funkcionalnost da ako imamo, npr, kocku koja se spusta duz pozitivne y-ose, i ako se na stranici centralne kocke cija je normala pozitivna y-osa nalazi kvadrat, program se prekida(radi testiranja, ove ce se primenjivati ako se oblici ne poklapaju).
+![update1](https://github.com/MATF-RG19/RG66-shapesorter/blob/master/images/rg2.png)
+
+Dodata je funkcionalnost da ako imamo, npr, kocku koja se spusta duz pozitivne y-ose, i ako se na stranici centralne kocke cija je normala pozitivna y-osa nalazi kvadrat, program se prekida(radi testiranja, ove ce se primenjivati ako se oblici ne poklapaju).
 Naredni plan je:
 * Dodatno refaktorisanje koda
 * Uvodjenje osvetljenja
