@@ -9,3 +9,13 @@ Naredni ciljevi
 * Srediti stranice centralne kocke
 * refaktorisati kod
 * proveriti poklapanja kada figura stigne do koordinatnog pocetka
+
+----------------------------------------------------------------------------------
+* Dodati razni 2D oblici na stranicama centralne kocke
+* Promenjena struktura projekta
+* Dodata delimicna provera(samo za jedan oblik) poklapanja figura sa centralnom kockom
+
+Dodato je funkcionalnost da ako imamo, npr, kocku koja se spusta duz pozitivne y-ose, i ako se na stranici centralne kocke cija je normala pozitivna y-osa nalazi kvadrat, program se prekida(radi testiranja, ove ce se primenjivati ako se oblici ne poklapaju).
+Naredni plan je:
+* Dodatno refaktorisanje koda
+* Uvodjenje osvetljenja
