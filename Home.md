@@ -21,3 +21,11 @@ Dodata je funkcionalnost da ako imamo, npr, kocku koja se spusta duz pozitivne y
 Naredni plan je:
 * Dodatno refaktorisanje koda
 * Uvodjenje osvetljenja
+
+----------------------------------------------------------------------------------
+* Dodate razne figure radi ispunjavanja prostora
+* Ispravljena provera "kolizije" sa glavnom kockom, samim tim, osnovna funkcionalnost igrice je gotova
+
+Potrebno je jos ukljuciti osvetljenje.
+
+![update2](https://github.com/MATF-RG19/RG66-shapesorter/blob/master/images/rg3.png)
