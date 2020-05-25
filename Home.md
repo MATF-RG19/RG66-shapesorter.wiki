@@ -29,3 +29,12 @@ Naredni plan je:
 Potrebno je jos ukljuciti osvetljenje.
 
 ![update2](https://github.com/MATF-RG19/RG66-shapesorter/blob/master/images/rg3.png)
+
+
+----------------------------------------------------------------------------------
+* Ukljuceno je osvetljenje
+* Refaktorisan main.cpp radi postizanja preglednosti
+
+![update3](https://github.com/MATF-RG19/RG66-shapesorter/blob/master/images/rg4.png)
+
+Projekat je spreman za pregledanje.
